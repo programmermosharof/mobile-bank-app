@@ -1,22 +1,57 @@
-<img src="./assets/Logo-full.png" width="200"  style="background:white;padding:10px;"/>
+# 💸 PAYOO — Smart MFS Interface
 
-# PAYOO - Smart MFS Interface 
+## 🚀 Overview
 
-## Overview
-PAYOO is a smart Mobile Financial Services (MFS) interface that provides a seamless digital banking experience. Built with HTML, CSS, DaisyUI, and Vanilla JavaScript, it offers a user-friendly platform for managing money transfers and financial transactions. The application supports key banking operations including adding money, cashouts, bonus rewards, and comprehensive transaction history tracking.
+PAYOO is a smart Mobile Financial Services (MFS) web application that simulates a digital banking experience.
+It allows users to perform essential financial operations like adding money, cashing out, sending money, and tracking transactions — all in a clean and user-friendly interface.
 
-## Features 
-- **Simple Login Interface** - Secure authentication with username and password
-- **Home Dashboard** - View account balance and quick access to all services
-- **Add Money** - Deposit funds into your PAYOO account
-- **Cash Out** - Withdraw money with PIN verification
-- **Money Transfer** - Send money to other users securely
-- **Bonus Rewards** - Earn and track promotional bonuses
-- **Transaction History** - Complete record of all financial activities
-- **PIN Security System** - Every transaction requires PIN authentication for enhanced security
-- **User-Friendly Interface** - Responsive design built with DaisyUI for optimal experience across devices
+This project is built using **HTML, CSS, Tailwind, DaisyUI, and Vanilla JavaScript**, focusing on real-world UI/UX and core logic implementation.
 
-## UI 
+---
+
+## ✨ Key Features
+
+* 🔐 **Authentication System**
+  Simple login interface with basic validation
+
+* 🏠 **Dashboard**
+  Overview of balance and quick access to all services
+
+* 💰 **Add Money**
+  Deposit funds into account
+
+* 💸 **Cash Out**
+  Withdraw money with PIN verification
+
+* 🔄 **Send Money**
+  Transfer funds securely between users
+
+* 🎁 **Bonus System**
+  Apply and track bonus rewards
+
+* 📊 **Transaction History**
+  Track all financial activities in one place
+
+* 🔑 **PIN Security**
+  Each transaction requires PIN verification
+
+* 📱 **Responsive UI**
+  Built with Tailwind + DaisyUI for clean and responsive design
+
+---
+
+## 🛠️ Tech Stack
+
+* HTML5
+* CSS3
+* Tailwind CSS
+* DaisyUI
+* Vanilla JavaScript
+
+---
+
+## 📸 UI Preview
+
 <table>
     <tr>
         <td>
@@ -53,26 +88,49 @@ PAYOO is a smart Mobile Financial Services (MFS) interface that provides a seaml
     
 </table>
 
-## How to use
 
-### 1. Clone the Repository
+---
+
+## ⚙️ Getting Started
+
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ProgrammingHero1/payoo-resources.git
+https://github.com/mosharof-dev/mobile-bank-app.git
 ```
 
-### 2. Install Dependencies
+### 2. Open project
 
-Copy the project assets and set up required CDNs:
+Simply open `index.html` in your browser
 
-- **Tailwind CSS** - Add to `<head>`:
+---
 
+## 🎯 Project Purpose
 
-- **DaisyUI** - Add after Tailwind:
+This project was built to:
 
+* Practice DOM manipulation with real-world scenarios
+* Strengthen JavaScript logic (transactions, validation, state handling)
+* Improve UI design using Tailwind & DaisyUI
+* Simulate a real fintech application experience
 
-- **Font Awesome** - Add Font Awesome icons:
+---
 
+## 📌 Future Improvements
 
-### 3. Start Building the Application
+* Add backend integration (Node.js / Next.js API routes)
+* Implement real authentication system
+* Store data using a database.
+* Add user accounts & history persistence
 
+---
+
+## 🤝 Connect with Me
+
+If you like this project or want to collaborate, feel free to connect! 🚀
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, consider giving it a ⭐ on GitHub!
